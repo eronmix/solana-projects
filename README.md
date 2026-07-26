@@ -1,2 +1,2 @@
-# solana-projects
+# atom456
 My Solana development experiments
